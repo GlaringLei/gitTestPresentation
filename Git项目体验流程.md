@@ -1,6 +1,6 @@
 # Git 项目体验流程（新手实操手册）
 
-> 这份文档按**日常项目开发的真实顺序**编排，每一步都给出「做什么 → 敲什么命令 → 看到什么结果 → 为什么这么做」。演示时从上到下逐节执行即可，不用跳步。
+> 这份文档按**日常项目开发的真实顺序**编排，每一步都给出「做什么 → 敲什么命令 → 看到什么结果 → 为什么这么做」。演示时从上到下逐节执行即可，不用跳步。  
 > 配套参考：`Git操作演示步骤.md`（任务要求）、`Git演示命令清单.md`（命令速查版）。
 
 ---
@@ -9,12 +9,12 @@
 
 Git 管文件的方式可以简单理解成三个区域：
 
-| 区域 | 是什么 | 对应命令 |
-| --- | --- | --- |
-| **工作区** | 你在 VSCode 里直接编辑的文件 | 编辑、保存、删除、重命名 |
-| **暂存区** | 「准备提交」的待办清单 | `git add`、`git rm`、`git mv` |
-| **版本库（本地仓库）** | 已经正式存档的历史快照 | `git commit`、`git log` |
-| **远端仓库** | 团队共享的服务器副本 | `git push`、`git pull` |
+| 区域            | 是什么                | 对应命令                        |
+| ------------- | ------------------ | --------------------------- |
+| **工作区**       | 你在 VSCode 里直接编辑的文件 | 编辑、保存、删除、重命名                |
+| **暂存区**       | 「准备提交」的待办清单        | `git add`、`git rm`、`git mv` |
+| **版本库（本地仓库）** | 已经正式存档的历史快照        | `git commit`、`git log`      |
+| **远端仓库**      | 团队共享的服务器副本         | `git push`、`git pull`       |
 
 **当前仓库状态**（已由前序操作完成，不用重做）：
 
@@ -25,14 +25,17 @@ Git 管文件的方式可以简单理解成三个区域：
 - `.gitignore` 已生效：汇报 PPT 和 `.workbuddy/` 已被忽略，不会进入版本库
 - GitHub 空仓库已创建完毕，Personal Access Token（token）已获取，**下一步将关联远端**
 
-> **关于远端（GitHub 标准流程）**：本流程直接连接真实 GitHub 远端仓库，使用 **HTTPS + Personal Access Token** 认证，完整演示「关联 origin → 首次 push → 分支推送 → 合并推送 → 清理远端分支」的标准协作链路。
+> **关于远端（GitHub 标准流程）**：本流程直接连接真实 GitHub 远端仓库，使用 **HTTPS + Personal Access Token** 认证，完整演示「关联 origin → 首次 push → 分支推送 → 合并推送 → 清理远端分支」的标准协作链路。  
 > 开始前请准备好两项信息（**不要把 token 写进任何文件、命令或提交中**）：
+>
 > 1. GitHub 仓库 HTTPS 地址：`https://github.com/<你的用户名>/<仓库名>.git`
 > 2. 具有 `repo` 权限的 Personal Access Token：首次 push 时作为密码输入，Windows 凭据管理器会自动记住，后续无需重复输入
 >
 > 若演示现场网络无法访问 github.com，可临时降级为本地裸仓库 `git init --bare ../git-test-remote.git` 并将 `origin` 指向它，其余命令不变，但需注明「远端环节为本地等价演示」。
 
 > **终端建议**：推荐用 **Git Bash**（开始菜单 → Git → Git Bash）或 VSCode 中切换到 Git Bash 来执行本流程，文档里的命令按 Bash 语法书写。若用 PowerShell / VSCode 默认终端，`cat > 文件名 <<'EOF'` 创建文件的部分请改为在 VSCode 里新建文件粘贴内容，或用 `Set-Content`；其余 `git` 命令完全一致。
+
+
 
 ---
 
@@ -334,8 +337,11 @@ git add src/app.py
 git commit -m "chore: 分支将版本号更新为 1.1-feature"
 ```
 
-> PowerShell 用户可把 `sed -i ...` 换成：
+> PowerShell 用户可把 `sed -i ...` 换成：  
+> |  |  |  
+> | --- | --- |  
 > `(Get-Content src/app.py) -replace 'VERSION = "1\.0"', 'VERSION = "1.1-main"' | Set-Content src/app.py`（分支上换成 `1.1-feature`）。
+
 
 ### 7.2 切回 main 合并，处理冲突
 

@@ -1,0 +1,137 @@
+# ============ 操作系统生成文件 ============
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ============ 编辑器 / IDE ============
+.vscode/
+.idea/
+.vs/
+*.iml
+*.swp
+*.swo
+*~
+
+# ============ 项目本地数据 ============
+.workbuddy/
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# ============ Node.js ============
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+.next/
+.nuxt/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.tsbuildinfo
+
+# ============ Java / Maven / Gradle ============
+target/
+.gradle/
+.mvn/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# ============ C / C++ ============
+*.o
+*.obj
+*.a
+*.lib
+*.dylib
+*.dll
+*.exe
+*.out
+
+# ============ 日志 / 临时 / 备份 ============
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*.pid
+*.seed
+.cache/
+
+# ============ 压缩包 ============
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+
+# ============ 环境变量与密钥 ============
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+credentials.json
+
+# ============ 数据库 / 本地缓存 ============
+*.sqlite
+*.sqlite3
+*.db
+.parcel-cache/
+
+# ============ Office 打开时的临时锁文件 ============
+~$*
+
+# ============ 本次演示需忽略的汇报 PPT ============
+Codex × Git × GitHub 项目全流程管理（实操汇报）.pptx
